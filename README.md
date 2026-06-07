@@ -1,13 +1,4 @@
-   _____ _           _                          __ _   
-  / ____| |         (_)                        / _| |  
- | (___ | |__  _ __  _ _ __ ___   ___ _ __ ___ | |_| |_ 
-  \___ \| '_ \| '_ \| | '_ ` _ \ / _ \ '__/ _ \|  _| __|
-  ____) | | | | |_) | | | | | | |  __/ | | (_) | | | |_ 
- |_____/|_| |_| .__/|_|_| |_| |_|\___|_|  \___/|_|  \__|
-               | |                                      
-               |_|        MEGAVAULT
-
-               # 🦐 Shrimpcraft MegaVault
+ # 🦐 Shrimpcraft MegaVault
 
 Welcome to the **Shrimpcraft MegaVault** — a massive archive of Shrimpcraft clients covering **every era of Minecraft**.
 
